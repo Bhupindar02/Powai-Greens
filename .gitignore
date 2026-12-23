@@ -1,0 +1,29 @@
+# Not needed by the site
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Internal production material — kept out of the public repo
+plan-references/
+guide.html
+README.internal.md
+
+# Unused build metadata and unreferenced image assets (not loaded by the site)
+assets/img/sizes.json
+assets/img/satori-01.webp
+assets/img/satori-01-s.webp
+assets/img/zen-01.webp
+assets/img/zen-01-s.webp
+assets/img/zen-04.webp
+assets/img/zen-04-s.webp
+assets/img/zen-05.webp
+assets/img/zen-05-s.webp
+assets/img/zen-06.webp
+assets/img/zen-06-s.webp
+assets/img/zen-07.webp
+assets/img/zen-07-s.webp
+assets/img/zen-17.webp
+assets/img/zen-17-s.webp
+assets/img/zen-23.webp
+assets/img/zen-23-s.webp
