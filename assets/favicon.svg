@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Powai Greens">
+  <rect width="512" height="512" fill="#14120f"/>
+  <rect x="28" y="28" width="456" height="456" fill="none" stroke="#a8824f" stroke-width="6" stroke-opacity="0.85"/>
+  <text x="256" y="302" text-anchor="middle" fill="#f5f0e7" font-family="Georgia, 'Times New Roman', serif" font-size="210" font-weight="400" letter-spacing="-6">PG</text>
+  <line x1="176" y1="356" x2="336" y2="356" stroke="#a8824f" stroke-width="4"/>
+</svg>
