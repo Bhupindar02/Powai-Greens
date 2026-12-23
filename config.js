@@ -97,7 +97,7 @@ window.POWAI = {
     eyebrow: "05 · Finishes", title: "What it is made of", text: "The same specification in both villas.",
     items: [
       ["Floors", "Ivory porcelain, 90 × 90 cm, inside and out. Non-slip in bathrooms and on terraces. Granite paving on the driveway."],
-      ["Walls and façade", "Ivory porcelain panels and aluminium panels with a metallic finish outside. Oak-finish panelling on the pergolas."],
+      ["Walls and facade", "Ivory porcelain panels and aluminium panels with a metallic finish outside. Oak-finish panelling on the pergolas."],
       ["Bathrooms", "Villeroy & Boch wall-hung toilets, Porcelanosa Krion washbasins, backlit mirrors, tempered glass showers, Grohe and Icónico taps."],
       ["Windows and doors", "Reynaers Hi-Finity aluminium frames, laminated glass railings, and a full-height pivoting front door."],
       ["Woodwork", "Lacquered floor-to-ceiling doors, slatted doors with glass backing, and fitted wardrobes."],
